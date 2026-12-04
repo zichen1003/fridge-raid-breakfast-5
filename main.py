@@ -22,7 +22,7 @@ Ingredients (serves 1)
 
 Steps
 1. Heat the oil in a pan over medium heat. Toast the bread 1 minute a side; set aside.
-2. Add the peas and oats with 2 tbsp water. Cook 2 minutes until the peas pop bright and the oats soften.
+2. Add the peas and oats with 2 tbsp water, stir once so the oats don't catch, and cook 2 minutes until the peas pop bright and the oats soften.
 3. Beat the eggs with half the yogurt, salt, pepper and chilli flakes.
 4. Pour the eggs in, scatter over the cheddar, and stir slowly about 2 minutes until just set and creamy.
 5. Pile onto the toast, dollop the rest of the yogurt on top, and add more chilli flakes. Eat at once.
